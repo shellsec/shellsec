@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 00:37 UTC",
-  "total": 816,
+  "updated": "2026-12-04 03:16 UTC",
+  "total": 835,
   "days": [
     {
       "date": "2025-11-30",
@@ -772,11 +772,11 @@
     },
     {
       "date": "2026-06-10",
-      "contributionCount": 4
+      "contributionCount": 3
     },
     {
       "date": "2026-06-11",
-      "contributionCount": 11
+      "contributionCount": 10
     },
     {
       "date": "2026-06-12",
@@ -1476,6 +1476,10 @@
     },
     {
       "date": "2026-12-03",
+      "contributionCount": 21
+    },
+    {
+      "date": "2026-12-04",
       "contributionCount": 0
     }
   ],
@@ -1578,7 +1582,7 @@
       "description": "SoftGitUp is a cross-platform software synchronization tool built on the principles of information security and data leakage prevention to minimize data uploads.SoftGitUp 是一个跨平台的软件同步工具，基于信息安全与数据防泄漏原则构建减少数据上传",
       "url": "https://github.com/shellsec/softgitup",
       "homepageUrl": null,
-      "pushedAt": "2026-11-27T04:37:25Z",
+      "pushedAt": "2026-12-03T09:20:02Z",
       "isFork": false,
       "stargazerCount": 17,
       "primaryLanguage": {
